@@ -35,12 +35,9 @@ Soy una persona proactiva, analítica y orientada a la resolución de problemas 
 
 ---
 
-### 📈 Estadísticas de GitHub
+Portfolio
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_DE_GITHUB&show_icons=true&theme=tokyonight&count_private=true" alt="Estadísticas de GitHub" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_DE_GITHUB&layout=compact&theme=tokyonight&langs_count=6" alt="Lenguajes más usados" height="180px"/>
-</p>
+"Actualmente estoy documentando mis proyectos de Análisis de Datos. ¡Pronto los verás aquí!".
 
 ---
 
